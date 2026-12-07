@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
-  <title id="title">Lambang Ruang Arsip</title>
-  <rect x="1" y="1" width="62" height="62" rx="31" fill="#203d32" stroke="#bd9458" stroke-width="2"/>
-  <path d="M17 44h30M21 39h22M23 35V21l9-5 9 5v14M28 35V24h8v11" fill="none" stroke="#f4eee0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-  <path d="m32 8 1.3 3.2 3.4.2-2.6 2.2.9 3.3-3-1.8-3 1.8.9-3.3-2.6-2.2 3.4-.2z" fill="#bd9458"/>
-</svg>
