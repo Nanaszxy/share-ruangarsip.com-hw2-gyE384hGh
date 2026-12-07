@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b25">
+  <title>Kronik Rengasdengklok — Ruang Arsip</title>
+  <meta name="description" content="Kronik fiksi berlatar Rengasdengklok menjelang Proklamasi.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Malam Musik di Rengasdengklok — Ruang Arsip">
+  <meta property="og:description" content="Kronik fiksi berlatar Rengasdengklok menjelang Proklamasi; bukan dokumen sejarah.">
+  <meta property="og:image" content="assets/1.jpeg">
+  <meta property="og:image:alt" content="Soekarno memegang gitar bersama para pemusik di Rengasdengklok, 16 Agustus 1945">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Malam Musik di Rengasdengklok — Ruang Arsip">
+  <meta name="twitter:description" content="Kronik fiksi berlatar Rengasdengklok menjelang Proklamasi; bukan dokumen sejarah.">
+  <meta name="twitter:image" content="assets/1.jpeg">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202821;
+      --muted: #6d746a;
+      --green: #203d32;
+      --green-dark: #172b25;
+      --gold: #bd9458;
+      --paper: #f7f5ef;
+      --line: #e7e2d7;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+    }
+
+    a { color: inherit; }
+
+    .masthead {
+      background: var(--green-dark);
+      color: #fff;
+    }
+
+    .masthead-inner,
+    .nav-inner,
+    .page,
+    .footer-inner {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    .masthead-inner {
+      min-height: 96px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 15px;
+      text-decoration: none;
+    }
+
+    .brand img { width: 52px; height: 52px; }
+
+    .brand-copy { display: grid; line-height: 1.2; }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 21px;
+      letter-spacing: .04em;
+    }
+
+    .brand-caption {
+      margin-top: 5px;
+      color: #c6d0c8;
+      font-size: 10px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    .masthead-note {
+      color: #d3d9d3;
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-align: right;
+      text-transform: uppercase;
+    }
+
+    .section-nav {
+      border-bottom: 1px solid rgba(255,255,255,.13);
+      background: var(--green);
+    }
+
+    .nav-inner {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+
+    .nav-inner a {
+      color: #e4e9e3;
+      font-size: 12px;
+      text-decoration: none;
+    }
+
+    .nav-inner a:hover { color: #fff; }
+
+    .page { padding: 48px 0 80px; }
+
+    .breadcrumb {
+      margin: 0 0 26px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .breadcrumb span { color: var(--gold); padding: 0 8px; }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+      color: #856638;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 27px;
+      height: 1px;
+      background: var(--gold);
+      content: "";
+    }
+
+    .article-heading {
+      max-width: 800px;
+      margin: 0 auto 34px;
+      text-align: center;
+    }
+
+    .feature-photo {
+      max-width: 920px;
+      margin: 0 auto 34px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #fffefa;
+    }
+
+    .feature-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .feature-photo figcaption {
+      padding: 10px 14px;
+      color: var(--muted);
+      font: 11px/1.5 var(--sans);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(36px, 5.2vw, 62px);
+      font-weight: 400;
+      letter-spacing: -.035em;
+      line-height: 1.08;
+    }
+
+    .dek {
+      max-width: 650px;
+      margin: 19px auto 0;
+      color: #62685f;
+      font-family: var(--serif);
+      font-size: 18px;
+      line-height: 1.55;
+    }
+
+    .article-byline {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+
+    .archive-card {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin: 0 0 34px;
+      border: 1px solid var(--line);
+      background: #fffefa;
+    }
+
+    .archive-field {
+      min-height: 83px;
+      padding: 16px 19px;
+      border-right: 1px solid var(--line);
+    }
+
+    .archive-field:last-child { border-right: 0; }
+
+    .archive-field dt {
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .archive-field dd {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 260px;
+      align-items: start;
+      gap: 54px;
+    }
+
+    .article-body {
+      max-width: 730px;
+      font-family: var(--serif);
+      font-size: 17px;
+      line-height: 1.85;
+    }
+
+    .article-body p { margin: 0 0 23px; }
+
+    .article-body .lead::first-letter {
+      float: left;
+      padding: 7px 9px 0 0;
+      color: var(--green);
+      font-size: 58px;
+      line-height: .8;
+    }
+
+    .article-body h2 {
+      margin: 42px 0 14px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-size: 27px;
+      font-weight: 400;
+      line-height: 1.25;
+    }
+
+    .article-body .dateline {
+      margin-top: 38px;
+      color: #686c63;
+      font-size: 14px;
+      font-style: italic;
+    }
+
+    .article-body .signature {
+      color: var(--green);
+      font-size: 17px;
+      font-style: normal;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 24px;
+      border: 1px solid var(--line);
+      background: #fffefa;
+    }
+
+    .sidebar-title {
+      margin: 0;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+      color: var(--green);
+      font-size: 10px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .sidebar-inner { padding: 17px 18px 20px; }
+
+    .sidebar-inner p {
+      margin: 0 0 17px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.65;
+    }
+
+    .sidebar-inner p:last-child { margin-bottom: 0; }
+
+    .sidebar-inner strong {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--ink);
+      font-size: 10px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    .footer {
+      padding: 23px 0;
+      background: var(--green-dark);
+      color: #d3d9d3;
+      font-size: 11px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .more-info {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto 12px;
+      color: var(--muted);
+      text-align: right;
+      font: 9px/1.5 var(--sans);
+    }
+
+    .more-info summary {
+      display: inline;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .more-info p { margin: 4px 0 0; }
+
+    @media (max-width: 760px) {
+      .masthead-inner, .nav-inner, .page, .footer-inner, .more-info {
+        width: min(100% - 32px, 600px);
+      }
+
+      .masthead-inner { min-height: 82px; }
+      .brand img { width: 45px; height: 45px; }
+      .brand-name { font-size: 18px; }
+      .brand-caption { font-size: 8px; }
+      .masthead-note { display: none; }
+      .nav-inner { gap: 22px; }
+      .page { padding-top: 32px; }
+      .archive-card { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .archive-field:nth-child(2) { border-right: 0; }
+      .archive-field:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .content-grid { grid-template-columns: 1fr; gap: 32px; }
+      .sidebar { position: static; }
+      .article-body { font-size: 16px; }
+    }
+
+    @media (max-width: 420px) {
+      .archive-field { padding: 13px; }
+      .archive-field dd { font-size: 11px; }
+      .footer-inner { flex-direction: column; gap: 5px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="#" aria-label="Ruang Arsip, halaman utama">
+        <img src="assets/logo.svg" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">Ruang Arsip</span>
+          <span class="brand-caption">Catatan sejarah &amp; dokumentasi</span>
+        </span>
+      </a>
+      <div class="masthead-note">Koleksi naratif<br>Dokumentasi sejarah Indonesia</div>
+    </div>
+    <nav class="section-nav" aria-label="Navigasi utama">
+      <div class="nav-inner">
+        <a href="#">Beranda</a>
+        <a href="#kronik">Kronik</a>
+        <a href="#konteks">Konteks Sejarah</a>
+        <a href="#ikhtisar">Ikhtisar</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <p class="breadcrumb">Ruang Arsip <span>/</span> Kronik Sejarah <span>/</span> Rengasdengklok</p>
+
+    <header class="article-heading">
+      <div class="eyebrow">Kronik fiksi</div>
+      <h1>Malam Musik di Rengasdengklok</h1>
+      <p class="dek">Catatan tentang sesi musik Bung Karno menjelang perumusan naskah Proklamasi, 16 Agustus 1945.</p>
+      <div class="article-byline">
+        <span>Rengasdengklok, Jawa Barat</span>
+        <span>16 Agustus 1945</span>
+        <span>Waktu baca 4 menit</span>
+      </div>
+    </header>
+
+    <figure class="feature-photo">
+      <img src="assets/1.jpeg" alt="Soekarno memegang gitar bersama para pemusik di Rengasdengklok, 16 Agustus 1945">
+      <figcaption>Soekarno memegang gitar bersama para pemusik di Rengasdengklok, 16 Agustus 1945.</figcaption>
+    </figure>
+
+    <dl class="archive-card" aria-label="Metadata dokumen">
+      <div class="archive-field">
+        <dt>Nomor berkas</dt>
+        <dd>ARS-160845/MK-01</dd>
+      </div>
+      <div class="archive-field">
+        <dt>Status dokumen</dt>
+        <dd>Catatan arsip lama</dd>
+      </div>
+      <div class="archive-field">
+        <dt>Lokasi</dt>
+        <dd>Rumah Djiaw Kie Siong, Karawang</dd>
+      </div>
+      <div class="archive-field">
+        <dt>Lembaran arsip</dt>
+        <dd>Kronik malam di Rengasdengklok</dd>
+      </div>
+    </dl>
+
+    <div class="content-grid">
+      <article class="article-body" id="kronik">
+        <p class="lead">RENGASDENGKLOK — Dalam tutur sejarah lisan dan arsip lama yang sudah lama kita simpan, kisah mengenai "sesi ngeband" Bung Karno di Rengasdengklok pada 16 Agustus 1945 telah lama hidup sebagai cerita latar—bukan kisah baru yang baru saja terungkap. Pada lembaran foto arsip lama koleksi kita, tampak Ir. Soekarno berpeci hitam dan berkemeja putih berdiri di depan mikrofon sambil memegang gitar listrik, diiringi rekan-rekan seperjuangan pada posisi bas, drum, dan tiupan saksofon, dengan keterangan tempat dan waktu yang tercatat: "Rengasdengklok, Jawa Barat, 16 Agustus, 1945".</p>
+
+        <h2 id="konteks">Pertautan Kronik dengan Fakta Sejarah Nyata</h2>
+        <p>Kisah lama ini sejak awal memang tertanam kuat pada detail sejarah yang nyata. Ir. Soekarno dikenal sebagai pemimpin yang sangat menggandrungi musik, seni tari, dan ekspresi budaya rakyat, sehingga gambaran Bung Karno berdiri di depan mikrofon sambil memainkan instrumen terasa selaras dengan karakter aslinya.</p>
+        <p>Secara historis, pada 16 Agustus 1945 golongan muda seperti Soekarni, Wikana, Aidit, dan Chaerul Saleh membawa Soekarno dan Mohammad Hatta ke Rengasdengklok agar jauh dari pengaruh Jepang di Jakarta. Dalam kronik kita, tempat persinggahan tersembunyi di rumah Djiaw Kie Siong inilah yang justru memungkinkan mereka menggelar sesi musik untuk meredakan ketegangan sebelum kembali berunding.</p>
+        <p>Malam 16 Agustus tersebut menjadi titik persimpangan sebelum rombongan bertolak kembali ke Jakarta menuju kediaman Laksamana Tadashi Maeda di Jalan Imam Bonjol No. 1 untuk merumuskan teks proklamasi pada dini hari 17 Agustus 1945.</p>
+
+        <h2 id="ikhtisar">Ikhtisar Kronik Arsip Ini</h2>
+        <p>Catatan arsip ini merangkum kisah Ir. Soekarno bersama lingkaran pemuda dan rekan seperjuangan menjelang proklamasi di Rengasdengklok pada 16 Agustus 1945, tepat sehari sebelum pembacaan Proklamasi di Jalan Pegangsaan Timur No. 56. Dalam kronik kita, sesi latihan musik dan cek sound tersebut berlangsung di tengah ketegangan politik sebagai jeda sebelum penyusunan naskah proklamasi di Jakarta.</p>
+
+        <p class="dateline">Jakarta, 22 Oktober 2009<br><span class="signature">— James Morgan McGill</span></p>
+      </article>
+
+      <aside class="sidebar" aria-label="Informasi berkas">
+        <h2 class="sidebar-title">Informasi berkas</h2>
+        <div class="sidebar-inner">
+          <p><strong>Koleksi</strong>Kronik Rengasdengklok</p>
+          <p><strong>Tanggal peristiwa</strong>16 Agustus 1945</p>
+          <p><strong>Wilayah</strong>Rengasdengklok, Karawang, Jawa Barat</p>
+          <p><strong>Topik</strong>Jelang Proklamasi Kemerdekaan</p>
+          <p><strong>Keterangan</strong>Naskah dituturkan turun-temurun di kalangan sendiri.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Ruang Arsip — Catatan sejarah &amp; dokumentasi</span>
+      <span>Koleksi editorial, bukan situs lembaga pemerintah</span>
+    </div>
+  </footer>
+  <details class="more-info">
+    <summary>click here for more information</summary>
+    <p>Seluruh hal-hal yang berada disini hanya berupa jenaka satirik semata dan tidak benar-benar terjadi di dunia nyata -Daffa</p>
+  </details>
+</body>
+</html>
